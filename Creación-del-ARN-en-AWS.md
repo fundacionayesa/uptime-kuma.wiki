@@ -15,8 +15,7 @@ Para el uso de la notificación de reinicio de AWS es necesario generar en la cu
 
 1. En la página de AWS, acceder a "Identity and Access Management (IAM)". Una vez ahí, vamos a la sección de roles.
 2. Creamos un nuevo rol. En "Tipo de entidad de confianza" seleccionamos "Política de confianza personalizada".
-3. En las opciones que se activan, seleccionar "Otra cuenta de AWS" e indicar el identificador de la cuenta a usar.
-4. Escribir el siguiente texto cambiando los placeholders necesarios:
+3. Escribir el siguiente texto cambiando los placeholders necesarios:
 
 ```
 {
@@ -38,7 +37,7 @@ Para el uso de la notificación de reinicio de AWS es necesario generar en la cu
 }
 ```
 
-5. Pulsamos siguiente para ir al paso de permisos.
-6. Marcamos la política que hemos creado anteriormente y pulsamos en "Siguiente"
-7. Asignamos un nombre al rol y pulsamos en crear.
-8. Una vez creado, si accedemos al detalle del rol podremos copiar el ARN que tenemos que introducir en los tags de UPTIME KUMA
+4. Pulsamos siguiente para ir al paso de permisos.
+5. Marcamos la política que hemos creado anteriormente y pulsamos en "Siguiente"
+6. Asignamos un nombre al rol y pulsamos en crear.
+7. Una vez creado, si accedemos al detalle del rol podremos copiar el ARN que tenemos que introducir en los tags de UPTIME KUMA
